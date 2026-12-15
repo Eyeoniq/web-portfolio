@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Earl Valdez portfolio
 
-## Getting Started
-
-First, run the development server:
+Vite, React, TanStack Router, TanStack Query, Tailwind and shadcn/ui.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Adding work
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Model:** add a folder of images and videos to `public/pics/models`.
+- **Render:** add a file or a folder to `public/pics/renders`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Restart the dev server, or push, and it appears on the site with its own page. Covers, titles and
+order can be adjusted in `src/lib/gallery.ts`.
 
-## Learn More
+Clay renders on Blender's default blue are cut out automatically, so they can float on the page and
+take a filament colour. Set that colour in the same file.
 
-To learn more about Next.js, take a look at the following resources:
+`npm run dev` and `npm run build` both run `scripts/build-gallery.mjs` first, which makes the
+resized images in `public/gen` (not committed).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploying
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`vercel.json` sets the framework to Vite, so no dashboard changes are needed.
